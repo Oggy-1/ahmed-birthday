@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎉</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Quicksand:wght@400;600&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <p>Preparing Something Special... ✨</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Page 1: Happy Birthday -->
+        <section id="birthday" class="page active">
+            <div class="container">
+                <h1 class="title animate__animated animate__fadeInDown">Happy Birthday, <span id="friend-name">Ahmed</span>!</h1>
+                <div class="gif-container">
+                    <img src="bubu-dudu-happy-birthday.gif" alt="Birthday Celebration" class="celebration-gif">
+                </div>
+                <p class="subtitle animate__animated animate__fadeInUp">Here's something small but made with a lot of love for you.</p>
+                <button class="next-btn animate__animated animate__pulse animate__infinite" onclick="scrollToSection('wishes')">
+                    Tap to Continue 🎉
+                </button>
+            </div>
+            <div class="floating-elements">
+                <div class="floating heart">❤️</div>
+                <div class="floating star">✨</div>
+                <div class="floating balloon">🎈</div>
+            </div>
+        </section>
+
+        <!-- Page 2: Wishes -->
+        <section id="wishes" class="page">
+            <div class="container">
+                <h2 class="section-title">For You, on Your Special Day</h2>
+                <div class="wishes-container">
+                    <div class="wish-card">
+                        <p>May this new chapter of your life be wrapped in peace, filled with gentle joys, 
+                            and blessed with moments that make your heart glow. May Allah guide your steps and surround you with endless happiness. 🎂</p>
+                    </div>
+                    <div class="wish-card">
+                        <p>On your special day, I pray that every dream you hold close blossoms beautifully. 
+                            May your life be touched with light, love, and divine blessings that stay with you in every season. ✨</p>
+                    </div>
+                    <div class="wish-card">
+                        <p>Wishing you a year where your soul feels calm, 
+                            your heart feels full, and your path shines bright. May Allah’s mercy, protection, and countless blessings always reach you before you even ask. 🎈</p>
+                    </div>
+                </div>
+                <button class="next-btn" onclick="scrollToSection('friendship')">
+                    Keep Scrolling 💫
+                </button>
+            </div>
+        </section>
+
+        <!-- Page 3: Friendship -->
+        <section id="friendship" class="page">
+            <div class="container">
+                <h2 class="section-title">Our Friendship 🤝✨</h2>
+                <div class="friendship-content">
+                    <p class="friendship-text">
+                        From the very beginning, I never felt the need for any friend other than you. 
+                        Your presence has always been enough for me. We argue, we fight, and we annoy each other sometimes—but none of that has ever shaken our bond. 
+                        If anything, it only proves how real and unbreakable our friendship truly is.</p>
+                        <p>You’ve been there in ways most people can’t even understand. You know my highs, my lows, my mood swings, and my silence. And still, you choose to stay. That’s rare, and that’s why I value you so much.</p>
+                        <p>No matter where life takes us, one thing will never change—</p>
+                        <p>You will always be my friend.</p>
+                        <p>You're the best, and I love you, bro. 💖
+                    </p>
+                    <div class="gif-collage">
+                        <img src="dudu-bubu.gif" alt="Friendship GIF 1">
+                        <img src="bubududukiwi-twitter.gif" alt="Friendship GIF 2">
+                    </div>
+                </div>
+                <button class="next-btn" onclick="scrollToSection('from-me')">
+                    One Last Thing...
+                </button>
+            </div>
+        </section>
+
+        <!-- Page 4: From Me -->
+        <section id="from-me" class="page">
+            <div class="container">
+                <h2 class="section-title">From... <span class="signature">Wardhan</span></h2>
+                <div class="personal-message">
+                    <p>Dear Ahmed,</p>
+                    <p>Happy Birthday! 🎉 </p>
+                    <p>Another year older… but don’t worry — you’re still young enough to make questionable decisions and blame them on “fun.”</p>
+                    <p>On a serious note, I pray that this new year brings you endless blessings, peace, success, and moments that make your heart truly happy. May Allah guide your path, protect you always, and fill your life with joy that never fades.</p>
+                    <p>Thank you for being the kind of friend who makes life fun, crazy, and meaningful — all at the same time. Stay the same, but maybe slightly wiser this year… just slightly. 😄</p>
+                    <p>Wishing you laughter, love, and all the good things you deserve.</p>
+                    <p>You’re amazing — don’t let the cake distract you from that. 🎂✨</p>
+                    <p class="closing">With lots of prayers and a little bit of roasting,</p>
+                    <p class="signature">Wardhan 💙</p>
+                </div>
+                <div class="heart-gif">
+                    <img src="bubu-dudu-sseeyall.gif" alt="Heart GIF">
+                </div>
+                <button class="final-btn" onclick="location.reload()">
+                    Made with Love ❤️ (Start Again?)
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- Background Music -->
+    <div class="music-control">
+        <button id="music-toggle" class="music-btn">
+            <span>🎵</span>
+        </button>
+        <audio id="bg-music" loop>
+            <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="js/confetti.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
